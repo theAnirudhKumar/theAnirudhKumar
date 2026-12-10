@@ -13,9 +13,10 @@ Free AI tools for people who aren't engineers, plus a community of CSMs and writ
 
 Everything here is free. Issues and ideas are welcome on every repo.
 
-**AI second brain**
+**AI workspaces**
 
 - **[CoworkOS](https://anirudhk.com/CoworkOS?ref=github)** - An AI second brain in plain markdown. It remembers your work and plans your week. Works with Claude, ChatGPT and other AI tools.
+- **[Arcus](https://go.cspulse.com/arcus?ref=github)** - An AI workspace for one CSM: mail, CRM, calls and calendar in one place, with drafts ready. Nothing goes out until you click.
 
 **Skills**
 
@@ -26,10 +27,6 @@ Everything here is free. Issues and ideas are welcome on every repo.
 **Lab**
 
 - **[Hustlyst Lab](https://go.hustlyst.com/lab?ref=github)** - Small tools that turn your own data into a shareable card: your meeting costs, a listening receipt, group chat awards. Runs in your browser, nothing is uploaded. [Source.](https://github.com/Hustlyst/lab)
-
-**Workspace**
-
-- **[Arcus](https://go.cspulse.com/arcus?ref=github)** - An AI workspace for one CSM: mail, CRM, calls and calendar in one place, with drafts ready. Nothing goes out until you click.
 
 ---
 
